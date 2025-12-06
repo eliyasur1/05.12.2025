@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plant Paradise</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-green-50">
+
+  <!-- ================================= NAVBAR ================================= -->
+  <nav class="fixed top-0 left-0 w-full bg-white shadow z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-5 h-16">
+
+      <!-- Logo -->
+      <h1 class="text-lg md:text-xl font-bold text-green-700">
+        🌿 Plant Paradise
+      </h1>
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex space-x-8 font-medium">
+        <li><a href="index.html" class="text-red-700 hover:text-green-700">Home</a></li>
+        <li><a href="about.html" class="text-red-700 hover:text-green-700">About</a></li>
+        <li><a href="product.html" class="text-red-700 hover:text-green-700">Products</a></li>
+        <li><a href="services.html" class="text-red-700 hover:text-green-700">Services</a></li>
+        <li><a href="blog.html" class="text-red-700 hover:text-green-700">Blog</a></li>
+        <li><a href="contact.html" class="text-red-700 hover:text-green-700">Contact</a></li>
+      </ul>
+
+      <!-- Mobile Menu Button -->
+      <button id="menuBtn" class="md:hidden text-3xl text-green-600">☰</button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white shadow px-5 py-3 space-y-3 text-gray-700 font-medium">
+      <a class="block py-2 hover:text-green-700" href="index.html">Home</a>
+      <a class="block py-2 hover:text-green-700" href="about.html">About</a>
+      <a class="block py-2 hover:text-green-700" href="product.html">Products</a>
+      <a class="block py-2 hover:text-green-700" href="services.html">Services</a>
+      <a class="block py-2 hover:text-green-700" href="blog.html">Blog </a>
+      <a class="block py-2 hover:text-green-700" href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- navbar spacing -->
+  <div class="h-16"></div>
+
+  <!--  -->
+  <section class="py-12 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-extrabold text-gray-900 mb-8 text-center">Contact Us</h2>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+
+        <!-- Contact Form -->
+        <div class="bg-white p-6 rounded-xl shadow">
+          <h3 class="text-xl font-semibold mb-4">Send Us a Message</h3>
+          <form action="#" method="POST" class="space-y-4">
+            <div>
+              <label class="block text-gray-700 font-medium mb-1" for="name">Name</label>
+              <input
+                class="w-full border border-gray-300 p-2 rounded focus:outline-none focus:ring-2 focus:ring-green-400"
+                type="text" id="name" name="name" required>
+            </div>
+            <div>
+              <label class="block text-gray-700 font-medium mb-1" for="email">Email</label>
+              <input
+                class="w-full border border-gray-300 p-2 rounded focus:outline-none focus:ring-2 focus:ring-green-400"
+                type="email" id="email" name="email" required>
+            </div>
+            <div>
+              <label class="block text-gray-700 font-medium mb-1" for="subject">Subject</label>
+              <input
+                class="w-full border border-gray-300 p-2 rounded focus:outline-none focus:ring-2 focus:ring-green-400"
+                type="text" id="subject" name="subject" required>
+            </div>
+            <div>
+              <label class="block text-gray-700 font-medium mb-1" for="message">Message</label>
+              <textarea
+                class="w-full border border-gray-300 p-2 rounded focus:outline-none focus:ring-2 focus:ring-green-400"
+                id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="bg-green-500 text-white px-6 py-2 rounded hover:bg-green-600 transition">Send
+              Message</button>
+          </form>
+        </div>
+
+        <!-- Contact Details & Map -->
+        <div class="space-y-6">
+          <!-- Direct Contact Details -->
+          <div class="bg-white p-6 rounded-xl shadow">
+            <h3 class="text-xl font-semibold mb-4">Direct Contact</h3>
+            <p class="text-gray-700"><strong>Phone:</strong> +1 234 567 890</p>
+            <p class="text-gray-700"><strong>Email:</strong> info@example.com</p>
+            <p class="text-gray-700"><strong>Address:</strong> 123 Green St, Plant City, USA</p>
+          </div>
+
+          <!-- Embedded Google Map -->
+          <div class="bg-white p-6 rounded-xl shadow">
+            <h3 class="text-xl font-semibold mb-4">Find Us</h3>
+            <iframe class="w-full h-64 rounded"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0198924062776!2d-122.41941508468156!3d37.77492977975974!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808b9b0c7d77%3A0xabcdef1234567890!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1600000000000!5m2!1sen!2sus"
+              allowfullscreen="" loading="lazy">
+            </iframe>
+          </div>
+
+          <!-- Business Hours -->
+          <div class="bg-white p-6 rounded-xl shadow">
+            <h3 class="text-xl font-semibold mb-4">Business Hours</h3>
+            <p class="text-gray-700">Mon - Fri: 9:00 AM - 6:00 PM</p>
+            <p class="text-gray-700">Sat: 10:00 AM - 4:00 PM</p>
+            <p class="text-gray-700">Sun: Closed</p>
+          </div>
+
+          <!-- Social Media Links -->
+          <div class="bg-white p-6 rounded-xl shadow">
+            <h3 class="text-xl font-semibold mb-4">Follow Us</h3>
+            <div class="flex space-x-4 text-gray-700">
+              <a href="www.facbook.com" class="hover:text-green-500 transition">Facebook</a>
+              <a href="www.instaram.com" class="hover:text-green-500 transition">Instagram</a>
+              <a href="www.twitter.com" class="hover:text-green-500 transition">Twitter</a>
+              <a href="www.linkenin.com" class="hover:text-green-500 transition">LinkedIn</a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ================================= FOOTER ================================= -->
+  <footer class="bg-green-900 text-green-100 py-12">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+      <div>
+        <h3 class="text-xl font-bold mb-3">Plant Paradise</h3>
+        <p>Your trusted online plant store.
+          Fresh, healthy plants delivered to your doorstep.</p>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold mb-3">Quick Links</h3>
+        <ul class="space-y-2">
+          <li><a href="index.html" class="hover:underline">Home</a></li>
+          <li><a href="about.html" class="hover:underline">About</a></li>
+          <li><a href="product.html" class="hover:underline">Products</a></li>
+          <li><a href="services.html" class="hover:underline">Services</a></li>
+          <li><a href="blog.html" class="hover:underline">Blog</a></li>
+          <li><a href="contact.html" class="hover:underline">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold mb-3">Contact</h3>
+        <p>📞 +880 1234-567890</p>
+        <p>📧 support@plantparadise.com</p>
+        <p>📍 Dhaka, Bangladesh</p>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-10 border-t border-green-700 pt-4">
+      © 2025 Plant Paradise — All Rights Reserved
+    </div>
+  </footer>
+
+
+  <!-- ================================= JS ================================= -->
+  <script>
+    const btn = document.getElementById("menuBtn");
+    const menu = document.getElementById("mobileMenu");
+
+    btn.addEventListener("click", () => {
+      menu.classList.toggle("hidden");
+    });
+  </script>
+
+</body>
+
+</html>

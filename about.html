@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plant Paradise</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-green-50">
+
+  <!-- ================================= NAVBAR ================================= -->
+  <nav class="fixed top-0 left-0 w-full bg-white shadow z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-5 h-16">
+
+      <!-- Logo -->
+      <h1 class="text-lg md:text-xl font-bold text-green-700">
+        🌿 Plant Paradise
+      </h1>
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex space-x-8 font-medium">
+        <li><a href="index.html" class="text-red-700 hover:text-green-700">Home</a></li>
+        <li><a href="about.html" class="text-red-700 hover:text-green-700">About</a></li>
+        <li><a href="product.html" class="text-red-700 hover:text-green-700">Products</a></li>
+        <li><a href="services.html" class="text-red-700 hover:text-green-700">Services</a></li>
+        <li><a href="blog.html" class="text-red-700 hover:text-green-700">Blog</a></li>
+        <li><a href="contact.html" class="text-red-700 hover:text-green-700">Contact</a></li>
+      </ul>
+
+      <!-- Mobile Menu Button -->
+      <button id="menuBtn" class="md:hidden text-3xl text-green-600">☰</button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white shadow px-5 py-3 space-y-3 text-gray-700 font-medium">
+      <a class="block py-2 hover:text-green-700" href="index.html">Home</a>
+      <a class="block py-2 hover:text-green-700" href="about.html">About</a>
+      <a class="block py-2 hover:text-green-700" href="product.html">Products</a>
+      <a class="block py-2 hover:text-green-700" href="services.html">Services</a>
+      <a class="block py-2 hover:text-green-700" href="blog.html">Blog </a>
+      <a class="block py-2 hover:text-green-700" href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- navbar spacing -->
+  <div class="h-16"></div>
+
+
+  <!-- ================= ABOUT PAGE ================= -->
+
+  <!-- Shop Story -->
+  <section class="max-w-5xl mx-auto px-6 py-14">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-6">Our Story</h2>
+
+    <p class="text-gray-700 leading-7 text-center max-w-3xl mx-auto">
+      Plant Paradise শুরু হয়েছিল 2020 সালে — খুব ছোট একটি ঘর থেকে।
+      আমাদের স্বপ্ন ছিল মানুষের ঘরকে সুন্দর, সতেজ এবং প্রাণবন্ত করে তোলা।
+      আজ আমরা বাংলাদেশের অন্যতম জনপ্রিয় অনলাইন প্ল্যান্ট স্টোর।
+      আমরা বিশ্বাস করি — <strong>“Green plants make happier homes.”</strong>
+    </p>
+
+    <img src="https://images.pexels.com/photos/6208087/pexels-photo-6208087.jpeg"
+      class="rounded-xl w-full h-72 object-cover mt-10 shadow" />
+  </section>
+
+
+  <!-- Team Members -->
+  <section class="bg-white py-16">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Meet Our Team</h2>
+
+    <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 px-6">
+
+      <div class="text-center bg-green-50 p-5 rounded-xl shadow hover:shadow-xl transition">
+        <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg"
+          class="w-32 h-32 rounded-full mx-auto object-cover border-4 border-green-200" />
+        <h3 class="mt-4 text-xl font-bold">Arif Khan</h3>
+        <p class="text-gray-600">Founder & Plant Expert</p>
+      </div>
+
+      <div class="text-center bg-green-50 p-5 rounded-xl shadow hover:shadow-xl transition">
+        <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg"
+          class="w-32 h-32 rounded-full mx-auto object-cover border-4 border-green-200" />
+        <h3 class="mt-4 text-xl font-bold">Sadia Rahman</h3>
+        <p class="text-gray-600">Plant Care Specialist</p>
+      </div>
+
+      <div class="text-center bg-green-50 p-5 rounded-xl shadow hover:shadow-xl transition">
+        <img src="https://images.pexels.com/photos/3778603/pexels-photo-3778603.jpeg"
+          class="w-32 h-32 rounded-full mx-auto object-cover border-4 border-green-200" />
+        <h3 class="mt-4 text-xl font-bold">Mehedi Hasan</h3>
+        <p class="text-gray-600">Delivery & Logistics</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Vision & Mission -->
+  <section class="max-w-5xl mx-auto px-6 py-16">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-10">Our Vision & Mission</h2>
+
+    <div class="grid md:grid-cols-2 gap-10">
+
+      <div class="bg-green-100 p-8 rounded-xl shadow">
+        <h3 class="text-2xl font-bold mb-3">🌿 Our Vision</h3>
+        <p class="text-gray-700 leading-7">
+          বাংলাদেশের প্রতিটি ঘরে একটি সবুজ গাছ পৌঁছে দেওয়া —
+          এমন একটি ভবিষ্যৎ তৈরি করা যেখানে প্রকৃতি মানুষের জীবনের অপরিহার্য অংশ হবে।
+        </p>
+      </div>
+
+      <div class="bg-green-100 p-8 rounded-xl shadow">
+        <h3 class="text-2xl font-bold mb-3">🌱 Our Mission</h3>
+        <p class="text-gray-700 leading-7">
+          মানসম্মত প্ল্যান্ট সরবরাহ, সহজ অনলাইন অর্ডার সিস্টেম, দ্রুত ডেলিভারি,
+          এবং পেশাদার প্ল্যান্ট কেয়ার গাইডলাইন প্রদান করা।
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Eco-Friendly Promise -->
+  <section class="bg-green-200 mx-auto py-16 px-6 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold mb-6">Our Eco-Friendly Promise</h2>
+
+    <p class="max-w-3xl mx-auto text-gray-700 leading-7">
+      আমরা পরিবেশবান্ধব প্যাকেজিং ব্যবহার করি, chemical-free healthy plants সরবরাহ করি
+      এবং পরিবেশ রক্ষায় ৫% আয় বৃক্ষরোপণে ব্যয় করি।
+      আমাদের লক্ষ্য: <strong>“A greener tomorrow for future generations.”</strong>
+    </p>
+
+    <img src="https://images.pexels.com/photos/1227513/pexels-photo-1227513.jpeg"
+      class="rounded-xl w-full max-w-3xl mx-auto h-72 object-cover mt-10 shadow" />
+  </section>
+
+
+  <!-- Store Location -->
+  <section class="max-w-5xl mx-auto px-6 py-16 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold mb-6">Our Store Location</h2>
+
+    <p class="text-gray-700 max-w-2xl mx-auto leading-7">
+      আমাদের ফিজিক্যাল স্টোরটি ঢাকার হৃদয়ে অবস্থিত।
+      এখানে আপনি সরাসরি এসে গাছ দেখতে, কিনতে এবং পরামর্শ নিতে পারবেন।
+    </p>
+
+    <div class="mt-10">
+      <iframe class="w-full h-72 rounded-xl shadow"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.840269516488!2d90.391234!3d23.750998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b89432b8d2d3%3A0x3b5980e6a00f7051!2sDhaka!5e0!3m2!1sen!2sbd!4v1700000000000"
+        allowfullscreen="">
+      </iframe>
+    </div>
+  </section>
+
+
+
+
+  <!-- ================================= FOOTER ================================= -->
+  <footer class="bg-green-900 text-green-100 py-12">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+      <div>
+        <h3 class="text-xl font-bold mb-3">Plant Paradise</h3>
+        <p>Your trusted online plant store.
+          Fresh, healthy plants delivered to your doorstep.</p>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold mb-3">Quick Links</h3>
+        <ul class="space-y-2">
+          <li><a href="index.html" class="hover:underline">Home</a></li>
+          <li><a href="about.html" class="hover:underline">About</a></li>
+          <li><a href="product.html" class="hover:underline">Products</a></li>
+          <li><a href="services.html" class="hover:underline">Services</a></li>
+          <li><a href="blog.html" class="hover:underline">Blog</a></li>
+          <li><a href="contact.html" class="hover:underline">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold mb-3">Contact</h3>
+        <p>📞 +880 1234-567890</p>
+        <p>📧 support@plantparadise.com</p>
+        <p>📍 Dhaka, Bangladesh</p>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-10 border-t border-green-700 pt-4">
+      © 2025 Plant Paradise — All Rights Reserved
+    </div>
+  </footer>
+
+
+  <!-- ================================= JS ================================= -->
+  <script>
+    const btn = document.getElementById("menuBtn");
+    const menu = document.getElementById("mobileMenu");
+
+    btn.addEventListener("click", () => {
+      menu.classList.toggle("hidden");
+    });
+  </script>
+
+</body>
+
+</html>
